@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stranger Things</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="entry" id="entry">
+    <div class="gate"></div>
+    <div class="enter-btn" id="enter">ENTER THE GATE</div>
+</div>
+
+<nav>
+    <h2>PORTFOLIO</h2>
+    <ul>
+        <li onclick="go('hero')">Home</li>
+        <li onclick="go('journey')">Journey</li>
+        <li onclick="go('skills')">Skills</li>
+        <li onclick="go('projects')">Projects</li>
+    </ul>
+</nav>
+
+<div class="main" id="main">
+
+<div class="hero" id="hero">
+    <div class="layer vecna"></div>
+    <div class="layer will" id="will"></div>
+    <div class="hero-text">
+        <h1>YOUR NAME</h1>
+        <p>Move your cursor to reveal the journey</p>
+    </div>
+</div>
+
+<section id="journey">
+    <video id="vid1" autoplay muted loop playsinline>
+        <source src="assets/vid1.mp4" type="video/mp4">
+    </video>
+    <div class="story-content">
+        <h2>My Journey</h2>
+        <p>
+            From curiosity to creation, my path through code has been an adventure.
+            Every project opens a gateway to new possibilities.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills & Technologies</h2>
+    <div class="cards" id="skillsContainer">
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">React</div>
+        <div class="card">Node.js</div>
+        <div class="card">CSS/HTML</div>
+        <div class="card">Git</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+    <p>
+        Explore the dimension of my work, where ideas transform into reality.
+        Each project tells a unique story of innovation and problem-solving.
+    </p>
+    <a class="cta" href="#" id="githubLink" target="_blank">VIEW GITHUB</a>
+</section>
+
+</div>
+
+<audio id="gateSound">
+    <source src="https://assets.mixkit.co/sfx/preview/mixkit-creepy-door-open-248.mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
