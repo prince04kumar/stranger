@@ -28,7 +28,7 @@ if(vid1){
                     forward=true
                     vid1.playbackRate=0.5
                     vid1.play()
-                }else{
+                }else   {
                     vid1.currentTime-=0.033
                 }
             },33)
